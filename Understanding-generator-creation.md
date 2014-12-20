@@ -117,21 +117,164 @@ The yeoman-generator module that we added as a dependency provides an API.
 So let's go ahead and require it.
 
 ```js
-var yeoman-generator = require(`yeoman-generator`);
+var yeoman_generator = require(`yeoman-generator`);
 module.exports = {};
 ```
 
 Let's see what the yeoman-generator module provides us with.
 
 ```js
-var yeoman-generator = require(`yeoman-generator`);
-console.log(yeoman-generator);
+var yeoman_generator = require('yeoman-generator');
+console.log(yeoman_generator);
 module.exports = {};
 ```
 
 Since we do not need to run this as a generator yet, we can just run it using node.
 
 ```bash
-node app/index.js
+$ node app/index.js
+{ [Function: createEnv]
+  file:
+   { _options: { write: true, encoding: 'utf8', logger: [Object] },
+     createEnv: [Function] },
+  Base:
+   { [Function: Base]
+     super_: { [Function: EventEmitter] listenerCount: [Function] },
+     extend: [Function: extend] },
+  NamedBase:
+   { [Function]
+     super_: { [Function: EventEmitter] listenerCount: [Function] },
+     extend: [Function: extend],
+     __super__:
+      { cacheRoot: [Function: cacheRoot],
+        _prepCopy: [Function: _prepCopy],
+        copy: [Function: copy],
+        bulkCopy: [Function: bulkCopy],
+        read: [Function: read],
+        write: [Function: write],
+        template: [Function: template],
+        engine: [Function: engine],
+        _directory: [Function: _directory],
+        directory: [Function: directory],
+        bulkDirectory: [Function: directory],
+        fetch: [Function: _fetch],
+        extract: [Function: _extract],
+        tarball: [Function: _extract],
+        expand: [Function: expand],
+        expandFiles: [Function: expandFiles],
+        isPathAbsolute: [Function],
+        mkdir: [Function],
+        runInstall: [Function],
+        installDependencies: [Function],
+        bowerInstall: [Function: install],
+        npmInstall: [Function: install],
+        _: [Object],
+        remote: [Function],
+        remoteDir: [Function],
+        domUpdate: [Function: domUpdate],
+        append: [Function: append],
+        prepend: [Function: prepend],
+        appendToFile: [Function: appendToFile],
+        prependToFile: [Function: prependToFile],
+        generateBlock: [Function: generateBlock],
+        appendFiles: [Function: appendFiles],
+        attributes: [Function: attributes],
+        appendScripts: [Function: appendScripts],
+        removeScript: [Function: removeScript],
+        appendStyles: [Function: appendStyles],
+        removeStyle: [Function: removeStyle],
+        appendScriptsDir: [Function: appendScriptsDir],
+        appendStylesDir: [Function: appendStylesDir],
+        readFileAsString: [Function: readFileAsString],
+        writeFileFromString: [Function: writeFileFromString],
+        help: [Function: help],
+        usage: [Function: usage],
+        desc: [Function: desc],
+        argumentsHelp: [Function: argumentsHelp],
+        optionsHelp: [Function: optionsHelp],
+        yeoman: '\n     _-----_\n    |       |\n    |\u001b[31m--(o)--\u001b[39m
+|   .--------------------------.\n   `---------'  |    \u001b[1m\u001b[33mWelcom
+e to Yeoman\u001b[39m\u001b[22m,    |\n    \u001b[33m(\u001b[39m _\u001b[33m'U`\
+u001b[39m_ \u001b[33m)\u001b[39m   |   \u001b[1m\u001b[33mladies and gentlemen!\
+u001b[39m\u001b[22m  |\n    /___A___\\   \'__________________________\'\n     \u
+001b[33m|  ~  |\u001b[39m\n   __\u001b[33m\'.___.\'\u001b[39m__\n '   \u001b[31m
+`  |\u001b[39m° \u001b[31m' Y\u001b[39m `\n',
+        user: [Object],
+        prompt: [Function],
+        invoke: [Function: invoke],
+        spawnCommand: [Function: spawnCommand],
+        option: [Function: option],
+        argument: [Function: argument],
+        parseOptions: [Function],
+        checkRequiredArgs: [Function],
+        run: [Function: run],
+        runHooks: [Function: runHooks],
+        hookFor: [Function: hookFor],
+        defaultFor: [Function: defaultFor],
+        composeWith: [Function: composeWith],
+        rootGeneratorName: [Function],
+        rootGeneratorVersion: [Function],
+        _getStorage: [Function],
+        _getGlobalStorage: [Function],
+        destinationRoot: [Function],
+        sourceRoot: [Function],
+        templatePath: [Function],
+        destinationPath: [Function],
+        getCollisionFilter: [Function],
+        determineAppname: [Function],
+        registerTransformStream: [Function],
+        _writeFiles: [Function] } },
+  test:
+   { decorated: [],
+     deprecate: [Function],
+     setUpTestDirectory: [Function: before],
+     before: [Function],
+     decorate: [Function: decorate],
+     stub: [Function: stub],
+     restore: [Function: restore],
+     gruntfile: [Function],
+     assertFile: [Function],
+     assertNoFile: [Function],
+     assertFiles: [Function],
+     assertFileContent: [Function],
+     assertNoFileContent: [Function],
+     assertTextEqual: [Function],
+     assertImplement: [Function],
+     testDirectory: [Function],
+     mockPrompt: [Function],
+     restorePrompt: [Function],
+     createDummyGenerator: [Function],
+     createGenerator: [Function],
+     registerDependencies: [Function],
+     run: [Function] },
+  assert:
+   { [Function: ok]
+     AssertionError: { [Function: AssertionError] super_: [Object] },
+     fail: [Function: fail],
+     ok: [Circular],
+     equal: [Function: equal],
+     notEqual: [Function: notEqual],
+     deepEqual: [Function: deepEqual],
+     notDeepEqual: [Function: notDeepEqual],
+     strictEqual: [Function: strictEqual],
+     notStrictEqual: [Function: notStrictEqual],
+     throws: [Function],
+     doesNotThrow: [Function],
+     ifError: [Function],
+     file: [Function],
+     noFile: [Function],
+     files: [Function],
+     fileContent: [Function],
+     noFileContent: [Function],
+     textEqual: [Function],
+     implement: [Function],
+     notImplement: [Function] },
+  generators:
+   { Base: { [Function: Base] super_: [Object], extend: [Function: extend] },
+     NamedBase:
+      { [Function]
+        super_: [Object],
+        extend: [Function: extend],
+        __super__: [Object] } } }
 ```
 
