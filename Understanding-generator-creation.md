@@ -372,7 +372,7 @@ $ yo some-awesome-project-generator
 [ 'file', 'Base', 'NamedBase', 'test', 'assert', 'generators' ]
 Task 1
 Task 2
-```bash
+```
 
 
 
