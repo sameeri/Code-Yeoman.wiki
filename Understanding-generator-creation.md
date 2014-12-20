@@ -365,5 +365,14 @@ Then run `yo`. yo will list out all our installed/registered generators.
 (Move up and down to reveal more choices)
 ```
 
-Just select our generator and run it.
+Just select our generator and run it. Alternately, you can specify the generator name too..
+
+```bash
+$ yo some-awesome-project-generator
+[ 'file', 'Base', 'NamedBase', 'test', 'assert', 'generators' ]
+Task 1
+Task 2
+```bash
+
+
 
