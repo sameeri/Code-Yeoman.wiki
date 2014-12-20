@@ -109,3 +109,29 @@ Since it's a module, let's start with exporting a module.
 ```js
 module.exports = {};
 ```
+
+Our code does nothing at this point of time. 
+
+The yeoman-generator module that we added as a dependency provides an API.
+
+So let's go ahead and require it.
+
+```js
+var yeoman-generator = require(`yeoman-generator`);
+module.exports = {};
+```
+
+Let's see what the yeoman-generator module provides us with.
+
+```js
+var yeoman-generator = require(`yeoman-generator`);
+console.log(yeoman-generator);
+module.exports = {};
+```
+
+Since we do not need to run this as a generator yet, we can just run it using node.
+
+```bash
+node app/index.js
+```
+
