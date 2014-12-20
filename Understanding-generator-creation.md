@@ -278,3 +278,92 @@ u001b[39m\u001b[22m  |\n    /___A___\\   \'__________________________\'\n     \u
         __super__: [Object] } } }
 ```
 
+If we add lodash to make use of it's awesome functionality, we can query the keys of the exposed object.
+
+```js
+var yeoman_generator = require('yeoman-generator');
+var _ = require('lodash');
+console.log(_.keys(yeoman_generator));
+module.exports = {};
+```
+
+```bash
+npm install --save lodash
+node app/index.js
+[ 'file', 'Base', 'NamedBase', 'test', 'assert', 'generators' ]
+```
+
+So, `yeoman-generator` provides a couple of generators. These are `Base` and `NamedBase`. They are functions, and both of them expose a public method called `extend`.
+
+These functions are basically "base" generators. We shall inherit from them and attach our own stuff.
+The `extend` method helps us in inheriting. It expects an object. 
+
+```js
+var our_generator = yeoman_generator.Base.extend({});
+```
+
+If we expose our_generator using module.exports, now `yo` will be able to run it seamlessly!
+
+Let's just do that.
+
+```
+var yeoman_generator = require('yeoman-generator');
+var _ = require('lodash');
+console.log(yeoman_generator);
+console.log(_.keys(yeoman_generator));
+var our_generator = yeoman_generator.Base.extend({});
+module.exports = our_generator;
+```
+
+That's it! Our custom generator is ready. It does'nt do nothing. But that how it works.
+
+If we attach methods on to our object that we pass into the extend method, they will all become
+`actions` and yo will run them in sequence.
+
+```js
+var yeoman_generator = require('yeoman-generator');
+var _ = require('lodash');
+
+
+console.log(_.keys(yeoman_generator));
+var tasks = {
+    method1: function someTask() {
+        console.log('Task 1');
+    },
+    method2: function someTask() {
+        console.log('Task 2');
+    }
+};
+
+var our_generator = yeoman_generator.Base.extend(tasks);
+module.exports = our_generator;
+```
+
+Now we should be able to see everything in action!!
+
+At the root of the generator application, run `npm link`.
+
+```bash
+$ npm link
+C:\Users\smarryboyina\AppData\Roaming\npm\node_modules\generator-some-awesome-pr
+oject-generator -> c:\work\sameeri\Code-Yeoman\generator-some-awesome-project-ge
+nerator
+```
+
+Then run `yo`. yo will list out all our installed/registered generators. 
+
+```bash
+ $ yo
+? 'Allo smarryboyina! What would you like to do? (Use arrow keys)
+  Run a generator
+> Some Awesome Project Generator
+  Blah
+  Generator
+  Warp9
+  ──────────────
+  Update your generators
+(Move up and down to reveal more choices)
+```
+
+Just select our generator and run it.
+
