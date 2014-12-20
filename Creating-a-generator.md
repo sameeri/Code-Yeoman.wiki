@@ -115,3 +115,8 @@ So now we have the blah generator in place and we can use it too..
 
 `blah` is the generator we created using the `generator-generator`.
 
+Take a look at the code of the [generator-generator](https://github.com/yeoman/generator-generator/blob/master/app/index.js) to see how it does what it does. Let's look at the code of the created generator in a little while.
+
+In summary, we would like to create a new generator. We have an existing option of choosing a helper. This is a generator and is appropriately named generator-generator.
+
+We have code to work off against thanks to this generator.
