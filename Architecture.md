@@ -12,7 +12,7 @@ Components
 
 ### [Inquirer](https://github.com/SBoudrias/Inquirer.js)
 
-### [Grouped-Queue](https://github.com/SBoudrias/grouped-queue)
+### [grouped-queue](https://github.com/SBoudrias/grouped-queue)
 
 
 
