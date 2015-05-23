@@ -1,6 +1,6 @@
 #### What is Scaffolding?
 
-Scaffolding is a technique used to create entire Projects, Project portions quickly based on templates. Scaffolding tools in various platforms exist these days. The concept had been made popular with `Ruby on Rails`. 
+Scaffolding is a meta-programming technique used to create entire Projects, Project portions quickly based on templates. Scaffolding tools in various platforms exist these days. The concept had been made popular with `Ruby on Rails`. 
 
 In the Ruby world, `Rails` is an MVC framework, which inspired many other MVC frameworks such as ASP.NET MVC.
 
