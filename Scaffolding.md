@@ -38,12 +38,12 @@ You might want to think about these
 
 ##### Ruby
 
-[Rails Guide - Getting Started](http://guides.rubyonrails.org/getting_started.html)
-[Rails Guide - Generators](http://guides.rubyonrails.org/generators.html)
+* [Rails Guide - Getting Started](http://guides.rubyonrails.org/getting_started.html)
+* [Rails Guide - Generators](http://guides.rubyonrails.org/generators.html)
 
 ##### JavaScript
-[Yeoman](http://yeoman.io/)
-[Slush](http://slushjs.github.io/#/)
+* [Yeoman](http://yeoman.io/)
+* [Slush](http://slushjs.github.io/#/)
 
 
 
