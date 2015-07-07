@@ -1,7 +1,7 @@
 > We get wise by asking questions, and even if these are not answered, we get wise, for a well-packed question carries its answer on its back as a snail carries its shell. - James Stevens
 
-Have you ever used the `npm init` command? If not, you can read [here](https://docs.npmjs.com/cli/init). 
-It's an easy command. It asks you some questions and it will create a package.json file for you.
+Have you ever used the `npm init` command? If not, you can read about it [here](https://docs.npmjs.com/cli/init). 
+It's an easy command. It asks you some questions and it will create a package.json file for you to get you started out on your node modules.
 
 Also, if you have worked with the `Yeoman`[http://yeoman.io/] system, and you run `yo` to scaffold a project out, then you know that yo lists out generators available and lets you choose a generator.
 
