@@ -75,5 +75,16 @@ Docs can be found at https://github.com/SBoudrias/Inquirer.js#question
 `filter` : Given the user selection, we can do something with it by adding a function.
 
 
+#### Question types
 
+With Inquirer, we can ask a variety of questions. 
+
+|type|how it works|
+|----|------------|
+|input|user can use the keyboard and enter text|
+|list|user can use `up` and `down` arrow keys and select an option from a list of options|
+|rawlist|user can enter an option number or key instead of navigating the list|
+|checkbox|user can select multiple options from a list of options|
+|confirm|user can specify yes or no|
+|password|User inputs text, but all text is displayed as *s on the screen|
 
