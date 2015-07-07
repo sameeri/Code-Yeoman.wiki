@@ -7,9 +7,9 @@ Also, if you have worked with the `Yeoman`[http://yeoman.io/] system, and you ru
 
 Maybe, you want to ask questions like this command, in your command line tool. 
 
-Well, then, you can use [Inquirer.js](https://github.com/SBoudrias/Inquirer.js/).
+Well, then, you can use [Inquirer.js](https://github.com/SBoudrias/Inquirer.js/). The `yo` cli uses `inquirer`.
 
-Inquirer.js is a framework and a way we can ask our users, questions, at the command line in our node projects. You create your questions, and you use inquirer's api to ask these questions and the answers are made available to you. And you can do something with them. You can parse/validate the answers, go do something based on the responses, for instance. The `yo` cli uses `inquirer`.
+Inquirer.js is a framework and a way we can ask our users, questions, at the command line in our node projects. You create your questions, and you use inquirer's api to ask these questions and the answers are made available to you. And you can do something with them. You can parse/validate the answers, go do something based on the responses, for instance. 
 
 [Who uses `Inquirer.js`?](https://www.npmjs.com/browse/depended/inquirer)
 
