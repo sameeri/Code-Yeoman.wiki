@@ -1,0 +1,60 @@
+> We get wise by asking questions, and even if these are not answered, we get wise, for a well-packed question carries its answer on its back as a snail carries its shell. - James Stevens
+
+[Inquirer.js](https://github.com/SBoudrias/Inquirer.js/) is a framework and a way we can ask our users, questions, at the command line in our node projects. You create your questions, and you use inquirer's api to ask these questions and the answers are made available to you. And you can do something with them. You can parse/validate the answers, go do something based on the responses, for instance. 
+
+So the Inquirer system is built on the model of `questions` and `answers`. Two simple object models.
+
+Let's see how to use this question/answer framework. 
+
+```js
+var inquirer = require('inquirer');
+console.log(inquirer);
+```
+
+```sh
+{ prompts: {},                                                     
+  Separator: { [Function: Separator] exclude: [Function] },        
+  ui:                                                              
+   { BottomBar: { [Function: Prompt] super_: [Function: UI] },     
+     Prompt: { [Function: PromptUI] super_: [Function: UI] } },    
+  createPromptModule: [Function],                                  
+  prompt:                                                          
+   { [Function]                                                    
+     prompts:                                                      
+      { list: [Object],                                            
+        input: [Object],                                           
+        confirm: [Object],                                         
+        rawlist: [Object],                                         
+        expand: [Object],                                          
+        checkbox: [Object],                                        
+        password: [Object] },                                      
+     registerPrompt: [Function],                                   
+     restoreDefaultPrompts: [Function] },                          
+  registerPrompt: [Function],                                      
+  restoreDefaultPrompts: [Function] }                              
+```
+
+inquirer has a pretty simple object exported. `prompt` is a function and that's what we need to use.
+
+To ask questions, we create question objects and put them in an array, and pass it to the prompt function.
+We can pass a callback function to prompt.  
+
+After all the questions are asked, the callback function is called by inquirer.js
+
+inquirer.js records the answers in a neat object structure for us to look at later and passes it as a parameter to the callback.
+
+```js
+inquirer.prompt([], function(answers){
+});
+```
+or better ...
+
+```js
+function doSomething(answers){
+  // Do whateva you want!
+}
+var questions = [];
+inquirer.prompt(questions, doSomething);
+```
+That's so easy! Now all we need to do is create some questions.
+
