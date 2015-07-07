@@ -34,15 +34,15 @@ console.log(inquirer);
   restoreDefaultPrompts: [Function] }                              
 ```
 
-inquirer has a pretty simple object exported. `Seperator`, `ui`, `prompt`.
+Inquirer has a pretty simple object exported. `Seperator`, `ui`, `prompt`.
 `prompt` is a method and that's what we are going to use first.
 
 To ask questions, we create question objects and put them in an array, and pass it to the prompt function.
 We can pass a callback function to prompt.  
 
-After all the questions are asked, the callback function is called by inquirer.js
+After all the questions are asked, the callback function is called by Inquirer.js
 
-inquirer.js records the answers in a neat object structure for us to look at later and passes it as a parameter to the callback.
+Inquirer.js records the answers in a neat object structure for us to look at later and passes it as a parameter to the callback.
 
 ```js
 inquirer.prompt([], function(answers){
