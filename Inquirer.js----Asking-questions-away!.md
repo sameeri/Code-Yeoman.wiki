@@ -1,6 +1,15 @@
 > We get wise by asking questions, and even if these are not answered, we get wise, for a well-packed question carries its answer on its back as a snail carries its shell. - James Stevens
 
-[Inquirer.js](https://github.com/SBoudrias/Inquirer.js/) is a framework and a way we can ask our users, questions, at the command line in our node projects. You create your questions, and you use inquirer's api to ask these questions and the answers are made available to you. And you can do something with them. You can parse/validate the answers, go do something based on the responses, for instance. 
+Have you ever used the `npm init` command? If not, you can read [here](https://docs.npmjs.com/cli/init). 
+It's an easy command. It asks you some questions and it will create a package.json file for you.
+
+Also, if you have worked with the `Yeoman`[http://yeoman.io/] system, and you run `yo` to scaffold a project out, then you know that yo lists out generators available and lets you choose a generator.
+
+Maybe, you want to ask questions like this command, in your command line tool. 
+
+[Inquirer.js](https://github.com/SBoudrias/Inquirer.js/) is a framework and a way we can ask our users, questions, at the command line in our node projects. You create your questions, and you use inquirer's api to ask these questions and the answers are made available to you. And you can do something with them. You can parse/validate the answers, go do something based on the responses, for instance. The `yo` cli uses `inquirer`.
+
+[Who uses `Inquirer.js`?](https://www.npmjs.com/browse/depended/inquirer)
 
 So the Inquirer system is built on the model of `questions` and `answers`. Two simple object models.
 
