@@ -62,17 +62,15 @@ That's so easy! Now all we need to do is create some questions.
 To do that, we need to understand the `question` object structure. It's an easy object model.
 Docs can be found at https://github.com/SBoudrias/Inquirer.js#question
 
-`message` : The question that will be displayed 
-`type`    : What kind of a question is this?
-`name`    : When inquirer stores our answers, how do we know that the answer is for this question
-
-
-`default` : Sometimes, you want to provide default answers. 
-`choices` : An array of choices for the user to choose from. It can be a function that returns this array as well.
-
-`validate` : User inputs sometime need to be validated. You might expect a number for an age, but the user might have entered a string.
-
-`filter` : Given the user selection, we can do something with it by adding a function.
+|property|purpose|
+|--------|-------|
+|`message`|The question that will be displayed|
+|`type`|What kind of a question is this?|
+|`name`|When inquirer stores our answers, how do we know that the answer is for this question|
+|`default`|Sometimes, you want to provide default answers.|
+|`choices`| : An array of choices for the user to choose from. It can be a function that returns this array as well.|
+|`validate`|User inputs sometime need to be validated. You might expect a number for an age, but the user might have entered a string.|
+|`filter`|Given the user selection, we can do something with it by adding a function.|
 
 
 #### Question types
