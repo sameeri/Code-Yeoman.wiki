@@ -59,6 +59,8 @@ inquirer.prompt(questions, doSomething);
 ```
 That's so easy! Now all we need to do is create some questions.
 
+#### The question object model
+
 To do that, we need to understand the `question` object structure. It's an easy object model.
 Docs can be found at https://github.com/SBoudrias/Inquirer.js#question
 
