@@ -1,3 +1,5 @@
+### Asking questions away!
+
 > We get wise by asking questions, and even if these are not answered, we get wise, for a well-packed question carries its answer on its back as a snail carries its shell. - James Stevens
 
 Have you ever used the `npm init` command? If not, you can read about it [here](https://docs.npmjs.com/cli/init). 
@@ -98,4 +100,3 @@ With Inquirer, we can ask a variety of questions.
 |checkbox|user can select multiple options from a list of options|
 |confirm|user can specify yes or no|
 |password|User inputs text, but all text is displayed as *s on the screen|
-
